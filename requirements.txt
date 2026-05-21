@@ -1,0 +1,31 @@
+# 旧的虚拟环境
+
+# torch==1.1.0
+# numpy==1.15.4
+# yacs==0.1.4
+# setuptools==40.6.2
+# pytest==4.4.0
+# Pillow==8.3.2
+# torchvision==0.3.0
+
+# 新的虚拟环境
+
+# requirements_new.txt
+# 适用于在新GPU上进行推理的环境
+
+# 核心框架：安装支持 CUDA 12.1 的 PyTorch 2.1.0 版本
+# --index-url 参数是关键，它会确保下载与新GPU兼容的版本
+
+--index-url https://download.pytorch.org/whl/cu121
+torch==2.1.0
+torchvision==0.16.0
+
+# 基础库
+numpy==1.26.3
+Pillow==10.2.0
+
+# 可选，但推荐用于显示进度条
+tqdm==4.66.5
+
+
+

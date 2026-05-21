@@ -1,0 +1,116 @@
+# ============================================================
+# Python
+# ============================================================
+__pycache__/
+*/__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+.eggs/
+build/
+dist/
+develop-eggs/
+.installed.cfg
+MANIFEST
+pip-log.txt
+pip-delete-this-directory.txt
+
+# ============================================================
+# Virtual envs / Conda
+# ============================================================
+.conda/
+.venv/
+venv/
+env/
+ENV/
+miniconda3/
+anaconda3/
+
+# ============================================================
+# IDE / OS
+# ============================================================
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+*/.settings/
+
+# ============================================================
+# Jupyter
+# ============================================================
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# Large root-level notebooks (with outputs / images)
+# clear outputs first if you want to commit them
+/3.ipynb
+/4.ipynb
+/tools/33.ipynb
+
+# ============================================================
+# Logs
+# ============================================================
+*.log
+logs/
+*/logs/
+
+# ============================================================
+# Datasets (too large for GitHub, download via scripts/prepare_cub.sh)
+# ============================================================
+resource/datasets/
+resource/models/
+
+# ============================================================
+# Pretrained / fine-tuned model weights (download separately)
+# ============================================================
+# Base Qwen2.5-VL model (download from HuggingFace / ModelScope)
+Qwen2.5-VL-7B-Instruct/
+
+# LoRA adapter binaries (keep config / README, drop large weights)
+qwen2.5_reranker_lora_adapter/**/*.safetensors
+qwen2.5_reranker_lora_adapter/**/*.bin
+qwen2.5_reranker_lora_adapter/**/optimizer.pt
+qwen2.5_reranker_lora_adapter/**/scheduler.pt
+qwen2.5_reranker_lora_adapter/**/rng_state.pth
+qwen2.5_reranker_lora_adapter/**/training_args.bin
+qwen2.5_reranker_lora_adapter/**/tokenizer.json
+qwen2.5_reranker_lora_adapter/**/events.out.tfevents.*
+qwen2.5_reranker_lora_adapter/checkpoint-*/
+
+# ============================================================
+# Training outputs / checkpoints
+# ============================================================
+output/
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+
+# ============================================================
+# Generated / heavy data files
+# ============================================================
+rerank_finetune_dataset.json
+rerank_train.json
+rerank_eval.json
+tools/top32_results_with_id.json
+tools/failure_top32.json
+
+# ============================================================
+# Archives
+# ============================================================
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.rar
+*.7z
+
+# ============================================================
+# Misc temp / scratch
+# ============================================================
+unused.txt
+f70f6709-*/

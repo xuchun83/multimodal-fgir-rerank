@@ -1,0 +1,24 @@
+# requirements_finetune.txt
+# 适用于 Qwen2.5-VL LoRA 微调的依赖库
+
+# 核心框架 (已提前安装)
+# torch==2.1.0+cu121
+# torchvision==0.16.0+cu121
+
+# Hugging Face 生态系统
+transformers==4.39.3
+accelerate==0.29.3
+datasets==2.19.0
+
+# PEFT (LoRA) 库
+peft==0.10.0
+
+# 4位量化训练，节省显存
+bitsandbytes==0.43.1
+
+# 其他基础库
+Pillow
+tqdm
+sentencepiece
+einops
+tiktoken # Qwen2 需要
